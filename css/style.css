@@ -1,0 +1,165 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  width: 100%;
+}
+.Image img {
+  width: 120px;
+  height: 120px;
+  margin: 2rem;
+}
+.text {
+  font-size: 50.8px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin: 240px;
+  margin-top: -30px;
+  color: white;
+}
+.main .container .text .style {
+  margin-top: 12px;
+  text-align: center;
+}
+.main .container {
+  background-color: black;
+  width: 65%;
+}
+.main .container2 {
+  background-color: #152127;
+  /* height: 100%; */
+  /* width: 75vh; */
+  width: 35%;
+  margin: 0px;
+  padding-top: 176px;
+  border: black;
+}
+.main .container2 .line {
+  font-size: 18px;
+  font-family: Arial;
+  color: #f1f4f7;
+  margin-left: 50px;
+  margin-top: 20px;
+}
+.main .container2 .inputbox {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+  margin-left: 50px;
+  margin-right: 100px;
+  gap: 10px;
+  border-radius: 20%;
+}
+.main .container2 .inputbox input {
+  padding: 20px;
+  border-radius: 15px;
+  background-color: #152127;
+  border: 1px solid #3b4c58;
+  outline: none;
+}
+.main .container2 .inputbox input:hover {
+  border-color: white;
+}
+.main .container2 .inputbox input::placeholder {
+  font-size: 17px;
+  color: #77a4af;
+}
+
+.inputbox input:focus {
+  border: 1px solid #4ba9fe;
+}
+
+.main .container2 .button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 25px;
+  margin-right: 100px;
+  margin-left: 50px;
+}
+.main .container2 .button button {
+  padding: 15px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 50px;
+  background-color: rgba(1, 99, 255, 0.406);
+  color: #f1f4f7;
+  cursor: pointer;
+  border: none;
+}
+.main .container2 .button .new {
+  text-align: center;
+  color: #f1f4f7;
+  font-family: Arial;
+  margin-top: 3px;
+  background-color: transparent;
+  border: none;
+}
+.main .container2 .button .new:hover {
+  background-color: rgb(75, 75, 75);
+}
+
+.btn {
+  margin-top: 75px;
+  margin-right: 100px;
+  margin-left: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.btn button {
+  font-size: 15px;
+  font-weight: bold;
+  width: 100%;
+
+  border: none;
+  border-radius: 50px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
+  gap: 10px;
+
+  padding: 8px;
+  cursor: pointer;
+  color: white;
+}
+.btn button:hover {
+  background-color: rgb(71, 77, 95);
+}
+.btn .btn1 {
+  border-radius: 50px;
+  border: 1px solid rgb(135, 135, 135);
+}
+.btn .btn2 {
+  border-radius: 50px;
+  border: 1px solid #4ba9fe;
+  color: #4ba9fe;
+  padding: 10px;
+}
+.btn img {
+  width: 15px;
+  height: 15px;
+  margin-top: 4px;
+}
+
+.txt {
+  color: #f1f4f7;
+  font-size: 20px;
+  font-family: Arial;
+  margin-top: 20px;
+  margin-right: 100px;
+  margin-left: 50px;
+  text-align: center;
+}
